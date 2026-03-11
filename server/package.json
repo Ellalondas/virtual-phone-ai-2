@@ -1,0 +1,20 @@
+{
+  "name": "virtual-phone-ai-server",
+  "version": "1.0.0",
+  "description": "Real-time WebSocket relay server for Virtual Phone AI WP plugin",
+  "main": "ws-server.js",
+  "scripts": {
+    "start": "node ws-server.js",
+    "dev":   "nodemon ws-server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk":  "^0.24.0",
+    "@deepgram/sdk":      "^3.5.0",
+    "node-fetch":         "^3.3.2",
+    "ws":                 "^8.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
